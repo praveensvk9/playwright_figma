@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "figmaNodeId": "1:23",
+      "selector": ".btn-primary",
+      "label": "Primary Button",
+      "url": "/"
+    },
+    {
+      "figmaNodeId": "1:45",
+      "selector": "h1.hero-title",
+      "label": "Hero Title",
+      "url": "/"
+    },
+    {
+      "figmaNodeId": "2:10",
+      "selector": ".nav-bar",
+      "label": "Navigation Bar",
+      "url": "/"
+    }
+  ]
+}
